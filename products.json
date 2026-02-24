@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Tomatoes",
+    "price": "₹30/kg",
+    "image": "https://via.placeholder.com/150?text=Tomatoes"
+  },
+  {
+    "id": 2,
+    "name": "Organic Apples",
+    "price": "₹120/kg",
+    "image": "https://via.placeholder.com/150?text=Apples"
+  },
+  {
+    "id": 3,
+    "name": "Green Spinach",
+    "price": "₹25/bundle",
+    "image": "https://via.placeholder.com/150?text=Spinach"
+  }
+]
